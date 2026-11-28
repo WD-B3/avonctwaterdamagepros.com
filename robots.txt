@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avonctwaterdamagepros.com/sitemap.xml
